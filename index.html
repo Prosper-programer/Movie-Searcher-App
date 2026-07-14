@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOVIE SEARCH APP</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- initial state -->
+    <div class="initial_state">
+      <i class="movie-icon" data-lucide="film"></i>
+      <h1>Search for a movie to get started</h1>
+      <div class="btn">
+        <input type="text" placeholder="Search for a movie title...." />
+        <button><i data-lucide="search"></i></button>
+      </div>
+    </div>
+    <!-- movie card -->
+    <div class="movie-card show-card">
+    </div>
+    <!-- movie card detail -->
+    <div class="movie-card-detail hide">
+    </div>
+    <!-- error state -->
+    <div class="error_state hide">
+      <i class="error-icon" data-lucide="alert-circle"></i>
+      <h1>Oops! Movie not found</h1>
+      <p>We couldn't find the movie you were looking for. Please check the spelling and try again.</p>
+    </div>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
